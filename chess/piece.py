@@ -15,5 +15,4 @@ def piece_name(piece_no):
         if piece_no in numbers:
             color = "black" if piece_no >= 7 else "white"
             return f"{color} {name}"
-
     return "unknown piece"
