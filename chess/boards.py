@@ -13,4 +13,16 @@ board = [
 ]
 
 board_df = pandas.DataFrame(board)
-print(board_df)
+# print(board_df)
+
+
+def turn_board(turn):
+    if turn % 2 == 0:
+        return board_df
+    else:
+        return board_df.iloc[::-1, ::-1]
+
+
+def new_data(board):
+    board_df = board
+    return board_df
